@@ -400,6 +400,11 @@ was added in OpenSSL 3.0.0.
 Support for ignoring unknown groups in SSL_CTX_set1_groups_list() and
 SSL_set1_groups_list() was added in OpenSSL 3.3.
 
+Support for group tuples, delimited by the C</> separator, along with the
+C<*> keyshare prediction prefix, the C<DEFAULT> pseudo-group name, and the
+C<-> group removal prefix in SSL_CTX_set1_groups_list() and
+SSL_set1_groups_list() was added in OpenSSL 3.5.
+
 Support for B<ML-KEM> was added in OpenSSL 3.5.
 
 OpenSSL 3.5 also introduced support for three I<hybrid> ECDH PQ key exchange
